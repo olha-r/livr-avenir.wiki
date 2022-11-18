@@ -1,4 +1,4 @@
-Data dictionary User
+## Data dictionary User
 | Conceptual name| Data type | Business rules            |
 | ---------------|:---------:| :-------------------------|
 | First name           | text      |  |
@@ -14,7 +14,7 @@ Data dictionary User
 | Number sent books      | integer   |  |
 | Number books in wish list     | integer   |  |
 
-Data dictionary Book
+## Data dictionary Book
 | Conceptual name| Data type | Business rules            |
 | ---------------|:---------:| :-------------------------|
 | Title          | text      |  |
