@@ -1,5 +1,5 @@
 14 juin 2023
-## DONE:
+## TO DO:
 * Le projet est décrit : Pitch + expression de besoin: savoir résumer son projet
 * Identifier les différents acteurs et les principales fonctionnalités (cela alimentera les "use cases" donc le diagramme)
 * Un persona par type acteur (se concentrer sur les objectifs et frustration des acteurs)
@@ -12,14 +12,14 @@
 - Choisir la stratégie de repository (un ou 2 repositories pour spéarer front et back ou pas) et de branches (main + au moins develop et ne travailler que sur develop pour le moment)
 - Commencer à implémenter le front (projet initalisé avec git, les dépendances nécessaires...)
 - Commencer à réfléchir au modèle de données pour couvrir les besoins des 5 US (entitiés, attributs, identifiants et relations). Pas besoin d'outils de modélisation pour le moment, papier + crayon c'est très bien !
-## TO DO:
+## DONE:
 
 
 18 juin 2023
-DONE:
+### DONE:
 - Upload image API
 
-TODO:
+### TO DO:
 -Upload image UI
 
 Try to add validation in UI
