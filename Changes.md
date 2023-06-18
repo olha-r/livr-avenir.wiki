@@ -26,3 +26,5 @@ Try to add validation in UI
 the post doesn't work
 
 Reword conception
+
+- How to get and set token
