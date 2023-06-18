@@ -13,3 +13,16 @@
 - Commencer à implémenter le front (projet initalisé avec git, les dépendances nécessaires...)
 - Commencer à réfléchir au modèle de données pour couvrir les besoins des 5 US (entitiés, attributs, identifiants et relations). Pas besoin d'outils de modélisation pour le moment, papier + crayon c'est très bien !
 ## TO DO:
+
+
+18 juin 2023
+DONE:
+- Upload image API
+
+TODO:
+-Upload image UI
+
+Try to add validation in UI
+the post doesn't work
+
+Reword conception
