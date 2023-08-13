@@ -1,0 +1,8 @@
+v-4
+![mcd-v4](https://github.com/olha-r/livr-avenir/assets/77837284/8feb93e0-631a-416d-8db1-e5aef1c91f02)
+![mld-v4](https://github.com/olha-r/livr-avenir/assets/77837284/a03b5baf-0bc7-47ae-86e2-bb5da29712e3)
+
+v-3
+
+![mcd-livravenir-v3](https://github.com/olha-r/livr-avenir/assets/77837284/cdff5e8c-f6d4-4296-ba7e-4cee664bf677)
+![mld-v3](https://github.com/olha-r/livr-avenir/assets/77837284/cae74085-4f09-4c3b-8323-d36f57989ec2)
