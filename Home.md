@@ -1,1 +1,1 @@
-Welcome to the Coffre aux trésors wiki!
+Welcome to the Livr'avenir wiki!
