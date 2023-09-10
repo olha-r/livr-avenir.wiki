@@ -1,3 +1,6 @@
+v-3
+![use-case-v3](https://github.com/olha-r/livr-avenir/assets/77837284/de64413e-fdcc-4e82-8371-4ada1e599a43)
+
 
 v-2
 
